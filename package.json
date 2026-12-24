@@ -56,7 +56,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.7",
-    "@nestjs/cli": "^12.0.15",
+    "@nestjs/cli": "^12.1.0",
     "@nestjs/schematics": "^11.1.0",
     "@nestjs/testing": "^11.2.7",
     "@swc/core": "^1.16.20",
